@@ -15,21 +15,21 @@ CS-Styles v0.7.30 (https://github.com/si9urd/cs-styles)
 </head>
 <body>
 <div id="root">
-  <header class="sticky" style="box-shadow: var(--cs-shadow-raised)">
-    <div class="container content">
-      <div class="cs-logo">CS-Styles</div>
+  <header class="sticky shadow-raised" style="box-shadow: var(--cs-shadow-raised)">
+    <div class="container h-split">
+      <div class="brand">CS-Styles</div>
       <nav>
-        <ul>
-          <li>
-            <!-- link as button example -->
-            <a href="https://github.com/si9urd/cs-styles" target="_blank" role="button" aria-label="GitHub">
-              <i style="--icon: var(--cs-icon-github)"></i>
-            </a>
-          </li>
-          <hr/>
-          <li>
-            <button data-theme-toggle aria-label="Toggle theme" onclick="toggleTheme()"></button>
-          </li>
+        <ul class="h-stack">
+            <li>
+              <!-- link as button example -->
+              <a href="https://github.com/si9urd/cs-styles" target="_blank" role="button" aria-label="GitHub">
+                <i style="--icon: var(--cs-icon-github)"></i>
+              </a>
+            </li>
+            <hr/>
+            <li>
+              <button data-theme-toggle onclick="toggleTheme()"></button>
+            </li>
         </ul>
       </nav>
     </div>
